@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swaad Aur Sanskaar | Authentic Indian Cuisine</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <!-- Google Fonts for Indian aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-flower1 me-2"></i>Swaad<span>Aur</span>Sanskaar
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#specialities">Specialities</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <a href="#reservation" class="btn btn-primary ms-lg-3 mt-3 mt-lg-0" data-bs-toggle="modal" data-bs-target="#reservationModal">
+                    <i class="bi bi-calendar-check me-1"></i>Book Table
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center" id="home">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h1 class="mb-4">Experience the Authentic Taste of India</h1>
+                    <p class="lead mb-4">Where tradition meets innovation in every bite. A culinary journey through the diverse flavors of India's rich heritage.</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="#menu" class="btn btn-primary btn-lg">
+                            <i class="bi bi-menu-button-wide me-2"></i>Explore Menu
+                        </a>
+                        <a href="#about" class="btn btn-outline-primary btn-lg">
+                            <i class="bi bi-play-circle me-2"></i>Our Story
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-5 indian-pattern" id="about">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title">Our Story & Tradition</h2>
+                    <p class="lead">Founded in 1995, Swaad Aur Sanskaar has been serving authentic Indian cuisine for over 25 years, preserving traditional recipes passed down through generations.</p>
+                    <p>Our chefs hail from different regions of India, bringing with them the unique culinary traditions of their homelands. From the robust flavors of Punjab to the delicate spices of Kerala, we celebrate India's incredible culinary diversity.</p>
+                    <p>We believe that food is more than sustenance—it's a connection to our heritage, a celebration of community, and an expression of love. Every dish is prepared with the same care and attention that you would find in an Indian home.</p>
+                    <div class="mt-4">
+                        <a href="#specialities" class="btn btn-primary">
+                            <i class="bi bi-arrow-right-circle me-2"></i>Our Specialities
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="img-fluid rounded shadow" alt="Indian Chef">
+                        </div>
+                        <div class="col-6 mt-5">
+                            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?ixlib=rb-4.0.3&auto=format&fit=crop&w-600&q=80" 
+                                 class="img-fluid rounded shadow" alt="Indian Food">
+                        </div>
+                        <div class="col-6">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY-BrxkBrhDQF1S9QkcOmeX-mQYbVbIlmsDg&s" 
+                                 class="img-fluid rounded shadow" alt="Spices">
+                        </div>
+                        <div class="col-6 mt-4">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="img-fluid rounded shadow" alt="Indian Restaurant">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="py-5 bg-light" id="menu">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Exquisite Menu</h2>
+                <p class="text-muted">A curated selection of traditional and contemporary Indian dishes</p>
+            </div>
+            
+            <!-- Starters -->
+            <div class="menu-category">
+                <h3 class="mb-4"><i class="bi bi-fire me-2" style="color: var(--saffron);"></i>Appetizers & Starters</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Paneer Tikka">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title mb-0">Paneer Tikka</h5>
+                                    <span class="badge badge-veg">VEG</span>
+                                </div>
+                                <p class="card-text">Cubes of marinated cottage cheese grilled in tandoor with bell peppers and onions.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">₹280</span>
+                                    <span class="badge badge-spicy">Spicy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzjSTAYdIs9x9NM8NwRHvjUUerXoPO1kU3Ig&s" class="card-img-top" alt="Chicken Tikka">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title mb-0">Chicken Tikka</h5>
+                                    <span class="badge badge-spicy">NON-VEG</span>
+                                </div>
+                                <p class="card-text">Succulent pieces of chicken marinated in spices and grilled to perfection.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">₹350</span>
+                                    <span class="badge badge-spicy">Spicy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Samosa">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title mb-0">Vegetable Samosa</h5>
+                                    <span class="badge badge-veg">VEG</span>
+                                </div>
+                                <p class="card-text">Crispy pastry filled with spiced potatoes and peas, served with mint chutney.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">₹180</span>
+                                    <span class="badge bg-secondary">Mild</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKjJNpe4rHrGbHxdZwNxQgpJWv1pTEnBnumQ&s" class="card-img-top" alt="Pakora">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="card-title mb-0">Mixed Pakora</h5>
+                                    <span class="badge badge-veg">VEG</span>
+                                </div>
+                                <p class="card-text">Assorted vegetables dipped in spiced chickpea batter and deep-fried.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">₹220</span>
+                                    <span class="badge bg-secondary">Mild</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Main Courses -->
+            <div class="menu-category">
+                <h3 class="mb-4"><i class="bi bi-egg-fried me-2" style="color: var(--saffron);"></i>Main Course</h3>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card shadow-sm">
+                            <div class="row g-0 h-100">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-start h-100 w-100 object-fit-cover" alt="Butter Chicken">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body d-flex flex-column h-100">
+                                        <div class="d-flex justify-content-between align-items-start mb-2">
+                                            <h5 class="card-title mb-0">Butter Chicken</h5>
+                                            <span class="badge badge-spicy">NON-VEG</span>
+                                        </div>
+                                        <p class="card-text flex-grow-1">Tender chicken cooked in a rich, creamy tomato-based gravy with butter and aromatic spices.</p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="price">₹450</span>
+                                            <span class="badge badge-spicy">Spicy</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card shadow-sm">
+                            <div class="row g-0 h-100">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-start h-100 w-100 object-fit-cover" alt="Paneer Butter Masala">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body d-flex flex-column h-100">
+                                        <div class="d-flex justify-content-between align-items-start mb-2">
+                                            <h5 class="card-title mb-0">Paneer Butter Masala</h5>
+                                            <span class="badge badge-veg">VEG</span>
+                                        </div>
+                                        <p class="card-text flex-grow-1">Soft cottage cheese cubes in a luscious, creamy gravy with butter and aromatic spices.</p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="price">₹380</span>
+                                            <span class="badge bg-secondary">Mild</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#full-menu" class="btn btn-outline-primary btn-lg">
+                    <i class="bi bi-book me-2"></i>View Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialities Section -->
+    <section class="py-5" id="specialities">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Specialities</h2>
+                <p class="text-muted">Signature dishes that define our culinary excellence</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4 text-center">
+                    <div class="feature-image mb-3">
+                        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             class="img-fluid rounded-circle shadow" 
+                             alt="Tandoori Dishes"
+                             style="width: 180px; height: 180px; object-fit: cover;">
+                    </div>
+                    <h4 class="mb-3">Tandoori Delights</h4>
+                    <p>Authentic clay oven cooking that locks in flavors and creates smoky, charred perfection.</p>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                    <div class="feature-image mb-3">
+                        <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             class="img-fluid rounded-circle shadow" 
+                             alt="Indian Breads"
+                             style="width: 180px; height: 180px; object-fit: cover;">
+                    </div>
+                    <h4 class="mb-3">Handmade Breads</h4>
+                    <p>Freshly baked naan, roti, and paratha made daily in our traditional tandoor.</p>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                    <div class="feature-image mb-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTIxcoL4YI6TsVW6jlitZ66dml2RqL8At3Zw&s" 
+                             class="img-fluid rounded-circle shadow" 
+                             alt="Thali Meal"
+                             style="width: 180px; height: 180px; object-fit: cover;">
+                    </div>
+                    <h4 class="mb-3">Chef's Special Thali</h4>
+                    <p>A complete meal experience with a selection of curries, breads, rice, and desserts.</p>
+                </div>
+            </div>
+            
+            <div class="row mt-5 pt-3">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card border-0 shadow-lg">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="img-fluid rounded-start h-100" 
+                                     alt="Buffet Spread"
+                                     style="object-fit: cover;">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body p-4">
+                                    <div class="row align-items-center h-100">
+                                        <div class="col-md-4 text-center">
+                                            <div class="display-4 text-warning">₹499</div>
+                                            <div class="text-muted">Per Person</div>
+                                        </div>
+                                        <div class="col-md-8">
+                                            <h4 class="card-title">Weekend Lunch Buffet</h4>
+                                            <p class="card-text">Every Saturday & Sunday, 12 PM - 4 PM. Experience a grand feast with over 30 dishes including appetizers, main course, breads, rice, and desserts.</p>
+                                            <a href="#reservation" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#reservationModal">
+                                                <i class="bi bi-calendar-check me-1"></i>Book Now
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 bg-light" id="testimonials">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="text-muted">Authentic experiences from our valued customers</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"The butter chicken here is the best I've had outside of India. The flavors are authentic and the service is exceptional."</p>
+                        <div class="testimonial-author">Priya Sharma</div>
+                        <div class="text-muted">Mumbai, India</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="testimonial-text">"As an NRI visiting after years, this restaurant brought back memories of home. The flavors are exactly like my mother's cooking."</p>
+                        <div class="testimonial-author">Raj Patel</div>
+                        <div class="text-muted">New York, USA</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card h-100">
+                        <div class="rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"I'm not Indian but I love Indian food. This place has introduced me to authentic dishes I'd never tried before. Highly recommended!"</p>
+                        <div class="testimonial-author">Michael Chen</div>
+                        <div class="text-muted">London, UK</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5><i class="bi bi-flower1 me-2"></i>Swaad Aur Sanskaar</h5>
+                    <p class="mt-3">Bringing the authentic taste of India to your table since 1995. Experience traditional recipes with a modern touch.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About Us</a>
+                        <a href="#menu">Menu</a>
+                        <a href="#specialities">Specialities</a>
+                        <a href="#testimonials">Reviews</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Us</h5>
+                    <div class="footer-links">
+                        <p><i class="bi bi-geo-alt me-2"></i> 123 Flavors Street, Connaught Place, New Delhi</p>
+                        <p><i class="bi bi-telephone me-2"></i> +91 11 2345 6789</p>
+                        <p><i class="bi bi-envelope me-2"></i> info@swaadaursanskaar.com</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Opening Hours</h5>
+                    <div class="footer-links">
+                        <p>Monday - Friday: 11:00 AM - 11:00 PM</p>
+                        <p>Saturday - Sunday: 10:00 AM - 12:00 AM</p>
+                        <p>Holidays: 10:00 AM - 11:00 PM</p>
+                    </div>
+                    <div class="mt-4">
+                        <a href="#reservation" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#reservationModal">
+                            <i class="bi bi-calendar-check me-1"></i>Book a Table
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Swaad Aur Sanskaar. All Rights Reserved. | Crafted with <i class="bi bi-heart-fill" style="color: var(--saffron);"></i> in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div class="modal fade" id="reservationModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Book Your Table</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="reservationForm">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="you@example.com" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="+91 98765 43210" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Time</label>
+                                <select class="form-select" required>
+                                    <option value="">Select Time</option>
+                                    <option>12:00 PM</option>
+                                    <option>12:30 PM</option>
+                                    <option>1:00 PM</option>
+                                    <option>1:30 PM</option>
+                                    <option>7:00 PM</option>
+                                    <option>7:30 PM</option>
+                                    <option>8:00 PM</option>
+                                    <option>8:30 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Number of Guests</label>
+                            <select class="form-select" required>
+                                <option value="">Select Guests</option>
+                                <option>1 Person</option>
+                                <option>2 People</option>
+                                <option>3 People</option>
+                                <option>4 People</option>
+                                <option>5 People</option>
+                                <option>6+ People</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Special Requests (Optional)</label>
+                            <textarea class="form-control" rows="3" placeholder="Any dietary requirements or special occasions?"></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
